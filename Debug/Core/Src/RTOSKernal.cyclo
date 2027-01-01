@@ -1,0 +1,17 @@
+../Drivers/CMSIS/Include/core_cm4.h:1688:22:__NVIC_EnableIRQ	2
+../Drivers/CMSIS/Include/core_cm4.h:1816:22:__NVIC_SetPriority	2
+../Core/Src/RTOSKernal.c:55:6:TASK1	1
+../Core/Src/RTOSKernal.c:63:6:TASK2	1
+../Core/Src/RTOSKernal.c:71:6:TASK3	1
+../Core/Src/RTOSKernal.c:99:6:TCB_stack_init	2
+../Core/Src/RTOSKernal.c:156:6:Task_connection_RR	2
+../Core/Src/RTOSKernal.c:178:6:Task_connection_Priority	2
+../Core/Src/RTOSKernal.c:203:9:AddPeriodicThread	3
+../Core/Src/RTOSKernal.c:219:6:periodicTaskRunner	3
+../Core/Src/RTOSKernal.c:265:6:Os_taskYield	1
+../Core/Src/RTOSKernal.c:273:6:os_systick_init	1
+../Core/Src/RTOSKernal.c:300:6:OSkernalInit	1
+../Core/Src/RTOSKernal.c:306:6:OSPeriodicTask_init	1
+../Core/Src/RTOSKernal.c:322:6:TIM2_IRQHandler	1
+../Core/Src/RTOSKernal.c:331:29:SysTick_Handler	1
+../Core/Src/RTOSKernal.c:407:29:osSchedulerLaunch	1

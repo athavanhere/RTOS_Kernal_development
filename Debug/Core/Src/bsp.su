@@ -1,0 +1,5 @@
+../Core/Src/bsp.c:15:6:led_init	4	static
+../Core/Src/bsp.c:24:6:led_on	4	static
+../Core/Src/bsp.c:29:6:led_off	4	static
+../Core/Src/bsp.c:34:6:button_init	4	static
+../Core/Src/bsp.c:42:9:get_btn_state	4	static
